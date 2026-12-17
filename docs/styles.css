@@ -83,7 +83,7 @@ section{
     display: flex;
     align-items: center;
 
-    background: url('img/cover.jpg') no-repeat;
+    background: url('img/cover.png') no-repeat;
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
